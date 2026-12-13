@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'Gluten';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./gluten-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Gluten';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./gluten-700.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Patrick Hand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./patrick-hand-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Patrick Hand SC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./patrick-hand-sc-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Yuyu';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./yuyu-400.ttf) format('truetype');
+}

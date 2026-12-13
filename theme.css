@@ -1,0 +1,38 @@
+@import url("./assets/fonts/fonts.css");
+
+:root {
+  color-scheme: light;
+
+  
+  --color-primary: #5366a8;
+  --color-primary-contrast: #f8f9ff;
+  --color-bg: #ece5ff;
+  --color-surface: #f4f5ff;
+  --color-text: #163392;
+  --color-muted: #6878a8;
+  --color-heading: #34467f;
+  --color-border: #b7c4ea;
+  --color-soft: #354372;
+  --color-post-bg: #eef0fc;
+  --color-panel-text: #163392;
+  --color-sidebar: #dce5fb;
+  --color-sidebar-text: #344574;
+  --color-night: #ece5ff;
+  --color-night-surface: #293875;
+  --color-accent: #c4d5f8;
+  --color-purple: #8798d2;
+  --color-purple-hover: #7182bf;
+  --color-danger: #b56581;
+  --color-avatar-1: #c5d7f3;
+  --color-avatar-2: #9caee0;
+  --color-avatar-3: #d9c9eb;
+  --color-avatar-4: #7385bd;
+  --color-avatar-5: #edf0ff;
+
+  --font-heading: "Patrick Hand SC", cursive;
+  --font-body: "Patrick Hand SC", cursive;
+  --font-post: "Kioves", "Patrick Hand", "Patrick Hand SC", cursive;
+  --font-accent: "Patrick Hand", cursive;
+  --radius: 0.5rem;
+  --radius-pill: 999px;
+}
